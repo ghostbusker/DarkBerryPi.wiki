@@ -2,7 +2,7 @@ This is the earliest working version of the script. I really wanted those plugin
 The Overclocking and UI Tweaks have their own project pages now.
 
 ***
-```Shell
+```shell
 #!/bin/bash
 
 ## Update system and install new softwares
