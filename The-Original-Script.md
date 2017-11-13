@@ -2,7 +2,8 @@ This is the earliest working version of the script. I really wanted those plugin
 The Overclocking and UI Tweaks have their own project pages now.
 
 ***
-`#!/bin/bash
+```Shell
+#!/bin/bash
 
 ## Update system and install new softwares
 
@@ -329,4 +330,5 @@ read answer
 if echo "$answer" | grep -iq "^y" ;then
     echo "shutting down..."
 	sudo shutdown now
-fi`
+fi
+```
